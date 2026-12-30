@@ -1,0 +1,16 @@
+[Unit]
+Description=Innovation Biskra - API Spring Boot
+After=network.target postgresql.service mongod.service
+Requires=postgresql.service mongod.service
+
+[Service]
+Type=simple
+User=innovation
+WorkingDirectory=/opt/innovation/backend
+EnvironmentFile=/etc/innovation/backend.env
+ExecStart=/usr/bin/java -jar /opt/innovation/backend/innovation.jar
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
