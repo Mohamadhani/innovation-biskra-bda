@@ -16,8 +16,17 @@ Navigateur → Nginx (80) → Next.js (3000) et API Spring Boot (8000) → Postg
 Recommandé : VM avec 4 Go de RAM, 25 Go de disque et un processeur compatible AVX.
 
 ```bash
+HOME :
 sudo apt update && sudo apt install -y git
 git clone https://github.com/Mohamadhani/innovation-biskra-bda.git
+cd innovation-biskra-bda
+sudo bash install_vm.sh
+
+DESKTOP :
+sudo apt install -y git
+cd "$(xdg-user-dir DESKTOP)"
+git clone https://github.com/Mohamadhani/innovation-biskra-bda.git
+ls innovation-biskra-bda
 cd innovation-biskra-bda
 sudo bash install_vm.sh
 ```
